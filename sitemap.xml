@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://2kigigamedev-stack.github.io/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://2kigigamedev-stack.github.io/ghost-detector/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://2kigigamedev-stack.github.io/ghost-detector/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://2kigigamedev-stack.github.io/ghost-detector/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://2kigigamedev-stack.github.io/ghost-detector/en/"/>
+  </url>
+  <url>
+    <loc>https://2kigigamedev-stack.github.io/ghost-detector/en/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://2kigigamedev-stack.github.io/ghost-detector/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://2kigigamedev-stack.github.io/ghost-detector/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://2kigigamedev-stack.github.io/ghost-detector/en/"/>
+  </url>
+  <url>
+    <loc>https://2kigigamedev-stack.github.io/ongyeol/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://2kigigamedev-stack.github.io/ongyeol/terms.html</loc>
+  </url>
+</urlset>
