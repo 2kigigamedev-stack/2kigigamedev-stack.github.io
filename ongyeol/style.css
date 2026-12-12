@@ -32,6 +32,16 @@ header.top { padding-top: 14px; padding-bottom: 14px; font-size: .92rem; }
 .crumbs a { color: var(--muted); }
 .lang { float: right; margin-top: -1.7em; }
 .lang a { color: var(--muted); }
+.pagenav { clear: both; margin-top: 10px; }
+.pagenav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.pagenav a {
+  display: inline-block; padding: 6px 14px; border-radius: 999px; text-decoration: none;
+  background: var(--card); border: 1px solid var(--line); color: var(--accent); font-weight: 600;
+}
+.pagenav a:hover { background: var(--bg2); }
+.pagenav a:focus-visible, .lang a:focus-visible, .crumbs a:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+section[id] { scroll-margin-top: 12px; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 
 .hero {
   background: radial-gradient(120% 80% at 80% 0%, var(--bg2), transparent 70%);
@@ -62,6 +72,15 @@ h2 { font-size: clamp(1.35rem, 4.4vw, 1.8rem); line-height: 1.35; margin: 0 0 20
 .uses li { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
 .uses b { display: block; margin-bottom: 2px; }
 .uses span { color: var(--muted); font-size: .95rem; }
+
+.steps { counter-reset: step; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); padding: 0; list-style: none; margin: 0; }
+.steps li { counter-increment: step; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
+.steps li::before {
+  content: counter(step); display: inline-grid; place-items: center; width: 28px; height: 28px; margin-bottom: 6px;
+  border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: .9rem;
+}
+.steps b { display: block; margin-bottom: 2px; }
+.steps span { color: var(--muted); font-size: .95rem; }
 
 .faq details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 4px 16px; margin-bottom: 10px; }
 .faq summary { cursor: pointer; font-weight: 600; padding: 10px 0; list-style-position: inside; }
